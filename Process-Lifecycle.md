@@ -7,3 +7,6 @@
 
 ## `Process Allocation Visualization`
 ![Untitled Diagram drawio](https://github.com/devrath/AndroidLifeCycleAlchemy/assets/1456191/0dfa6550-b512-4421-a74e-2d797d3631f3)
+* See, When an Android device starts up, Several processes are created out of the box.
+* In the diagram you can observe that some automatically created processes are `Location`, `Wifi`.
+* Now when we start the application a new process is created for that app.
