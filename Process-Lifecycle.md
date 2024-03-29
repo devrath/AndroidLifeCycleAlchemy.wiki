@@ -10,3 +10,11 @@
 * See, When an Android device starts up, Several processes are created out of the box.
 * In the diagram you can observe that some automatically created processes are `Location`, `Wifi`.
 * Now when we start the application a new process is created for that app.
+
+## `How to check the process that is running currently`
+```kotlin
+adb -e shell ps -A -o PID,NAME | grep -E "PID|techyourchance"
+```
+
+
+
