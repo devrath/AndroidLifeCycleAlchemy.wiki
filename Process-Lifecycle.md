@@ -13,7 +13,7 @@
 
 ## `How to check the process that is running currently`
 ```kotlin
-adb -e shell ps -A -o PID,NAME | grep -E "PID|techyourchance"
+adb -e shell ps -A -o PID,NAME | grep -E "PID|istudio"
 ```
 
 
