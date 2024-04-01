@@ -15,6 +15,9 @@
 ```kotlin
 adb -e shell ps -A -o PID,NAME | grep -E "PID|istudio"
 ```
+* We can observe that, Once the process is launched a new `process-id` is created and it remains active until the Android app is active.
+* If we put the app in the background and bring it to the foreground later, We can observe that the `process-id` remains unchanged.
+* If you kill the app and restart it again later, Then a new `process-id` will be allocated.
 
 
 
