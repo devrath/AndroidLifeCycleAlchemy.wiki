@@ -7,3 +7,7 @@
 * In the diagram you can see other applications are also present, So `SCREEN` becomes a shared resource. So there can be multiple applications competing for the shared screen resource.
 
 ## `Implications of screen being shared resource`
+* The `OS` should be able to transfer the control from one activity to another.
+* When this transfer happens, Both activities need to be notified about the transfer. Because the activity is in focus continuous drawing of the UI takes place and when the activity is out of focus the continuous drawing of the UI stops.
+* Activities should be able to share the data between them.
+* <--- Activity life cycle supports all these requirements --->
