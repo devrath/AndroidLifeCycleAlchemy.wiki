@@ -19,3 +19,7 @@
 * `Context` is a class that knows too much and does too much and what we call a `GOD-OBJECT`.
 * Since our `activity` also extends `context`. The `activity` is also called a `GOD-OBJECT`.
 * We should always prefer `COMPOSITION` over `INHERITANCE`, But as we can see here it is being ignored.
+
+## `About back stack`
+<img width="666" alt="Screenshot 2024-04-07 at 10 13 25 PM" src="https://github.com/devrath/AndroidLifeCycleAlchemy/assets/1456191/602b1a20-e0e1-427b-b4a8-a8f4c3210cd9">
+
