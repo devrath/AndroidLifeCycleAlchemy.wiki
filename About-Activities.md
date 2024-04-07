@@ -11,3 +11,11 @@
 * When this transfer happens, Both activities need to be notified about the transfer. Because the activity is in focus continuous drawing of the UI takes place and when the activity is out of focus the continuous drawing of the UI stops.
 * Activities should be able to share the data between them.
 * <--- Activity life cycle supports all these requirements --->
+
+## `Activity as Context`
+* `Activity` class extends `ContextWrapper` and this extends another class and so on. The `activity` has `10,000` lines of code so it is a hugely complex class.
+* `Context` is an `abstract` class meaning it does not have an implementation and it is meant to be implemented by other classes such as `Activity`.
+* So basically the `context` is the main interface between your source code and Android operating system.
+* `Context` is a class that knows too much and does too much and what we call a `GOD-OBJECT`.
+* Since our `activity` also extends `context`. The `activity` is also called a `GOD-OBJECT`.
+* We should always prefer `COMPOSITION` over `INHERITANCE`, But as we can see here it is being ignored.
